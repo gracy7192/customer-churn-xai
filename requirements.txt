@@ -8,3 +8,4 @@ jupyter
 xgboost
 shap
 streamlit
+plotly
